@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Vidget</string>
+    <string name="widget_description">Динамический виджет, управляемый вашим JavaScript-кодом</string>
+    <string name="widget_empty_title">Нет данных</string>
+    <string name="widget_empty_subtitle">Откройте приложение и сохраните JS-скрипт</string>
+    <string name="widget_error_title">Ошибка скрипта</string>
+    <string name="widget_refresh_action">Обновить</string>
+    <string name="widget_now_badge">Сейчас</string>
+    <string name="widget_next_title">Дальше</string>
+    <string name="editor_subtitle">JS Studio</string>
+    <string name="editor_preview_label">Превью виджета</string>
+    <string name="editor_code_label">JavaScript-код</string>
+    <string name="editor_code_hint">Верните JSON.stringify({ title, text, backgroundColor })</string>
+    <string name="editor_test_button">Тест</string>
+    <string name="editor_sample_button">Пример</string>
+    <string name="editor_save_apply_button">Сохранить и применить к виджету</string>
+    <string name="editor_status_running">Выполнение скрипта…</string>
+    <string name="editor_status_preview_ready">Превью обновлено (нажмите «Сохранить», чтобы применить к виджету)</string>
+    <string name="editor_status_applied">Сохранено и применено к виджету на рабочем столе</string>
+    <string name="editor_status_error_title">Ошибка выполнения скрипта</string>
+    <string name="editor_customization_label">Оформление виджета</string>
+    <string name="editor_bg_color_label">Цвет фона</string>
+    <string name="editor_text_color_label">Цвет текста</string>
+    <string name="editor_color_auto">Авто</string>
+    <string name="editor_hex_hint">#RRGGBB</string>
+    <string name="editor_bg_image_label">Фото на фон</string>
+    <string name="editor_pick_image_button">Выбрать из галереи</string>
+    <string name="editor_clear_image_button">Убрать фото</string>
+    <string name="editor_bg_image_selected">Фото выбрано</string>
+    <string name="editor_bg_image_error">Не удалось загрузить изображение</string>
+</resources>
